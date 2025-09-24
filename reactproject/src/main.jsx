@@ -1,10 +1,10 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "/src/index.css";
-import DigitalClock from "./DigitalClock.jsx";
+import Greeting from "./Greeting.jsx";
 
 createRoot(document.getElementById("root")).render(
     <StrictMode>
-      <DigitalClock/>
+      <Greeting/>
     </StrictMode>
 );
